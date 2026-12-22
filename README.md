@@ -1,4 +1,4 @@
-# Классификация русскоязычных новостей с помощью Qwen3-0.6B и LoRA
+<img width="2700" height="750" alt="eda" src="https://github.com/user-attachments/assets/3f684536-32bf-4800-a3c4-ecc74ed3a740" /># Классификация русскоязычных новостей с помощью Qwen3-0.6B и LoRA
 
 Лабораторная работа № 3, вариант 6. Модель Qwen3-0.6B адаптируется для тематической классификации новостей (11 классов). Сравниваются обучение одной классификационной головы (baseline) и LoRA с рангами r = 4, 8, 16, 32.
 
@@ -18,7 +18,7 @@
 
 Тексты обрезаются до 256 токенов (обрезается около 90% текстов), padding динамический, справа.
 
-![Разведочный анализ](results/eda.png)
+<img width="2700" height="750" alt="eda" src="https://github.com/user-attachments/assets/79c786d0-e9e3-4998-a273-a2a7fd70cfca" />
 
 ## Модель и обучение
 
@@ -62,17 +62,17 @@
 
 ### Сравнение конфигураций
 
-![Сравнение](results/comparison.png)
+<img width="2250" height="1950" alt="comparison" src="https://github.com/user-attachments/assets/6ef457a5-6172-4e25-95fa-09fde03711c7" />
 
 ### Графики обучения
 
-![Кривые обучения](results/curves.png)
+<img width="2850" height="750" alt="curves" src="https://github.com/user-attachments/assets/8e43596d-b5c3-4235-8881-9646b7131067" />
 
 ### Анализ ошибок
 
 Для анализа взят ранг r = 16 (лучший по валидационному macro-F1).
 
-![Матрица ошибок и F1 по классам](results/errors.png)
+<img width="3000" height="1200" alt="errors" src="https://github.com/user-attachments/assets/c775c17b-89a7-426a-b75b-9fb9c2af6d1f" />
 
 Лучше всего распознаются `sports` (F1 = 0.98), `gloss` (0.94), `culture` и `travel` (0.92). Самый трудный класс — `society` (F1 ≈ 0.69): он путается с `conflicts`, `politics` и `climate`. Также часто путаются `politics` и `conflicts`.
 
